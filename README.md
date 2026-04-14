@@ -1,6 +1,6 @@
 # TaskFlow — Task Manager App
 
-A full-stack task manager with a **React** frontend and **Python (FastAPI)** backend, matching the purple-themed UI from the screenshot.
+A full-stack task manager with a **React** frontend and **Python (FastAPI)** backend.
 
 ---
 
